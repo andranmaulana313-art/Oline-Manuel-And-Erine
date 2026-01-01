@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #28a745;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #218838;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    background: white;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;        /* supaya turun ke bawah kalau penuh */
+  gap: 20px;              /* jarak antar foto */
+}
+
+.gallery img {
+  width: 150px;
+  height: auto;
+  border-radius: 8px;     /* opsional biar halus */
+}
+.video-container {
+  max-width: 600px;
+}
+
+.video-container video {
+  width: 100%;
+  border-radius: 10px;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.animasi-gambar {
+    width: 200px;
+    height: 150px;
+    cursor: pointer;
+    transition: transform 0.5s ease; /* Transisi halus selama 0.5 detik */
+}
+
+.animasi-gambar.aktif {
+    transform: scale(1.2); /* Zoom in saat diklik */
+}
+.Video-container {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.Video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out; /* Efek fade seperti video */
+}
+
+.Video.aktif {
+    opacity: 1;
+}
